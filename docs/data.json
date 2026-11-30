@@ -3,6 +3,14 @@
     {
       "exchange": "CZCE",
       "exchange_name": "郑商所",
+      "title": "关于调整指定菜籽油、菜籽粕交割仓（厂）库的公告",
+      "notice_date": "2026-11-30",
+      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/11/d2fbf84ab0674938b2f4c00faf933f5b.htm",
+      "crawled_date": "2026-11-30"
+    },
+    {
+      "exchange": "CZCE",
+      "exchange_name": "郑商所",
       "title": "风险提示函",
       "notice_date": "2026-11-27",
       "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/11/e351da9c382d41d39f4526b1b1817273.htm",
@@ -3737,7 +3745,7 @@
       "crawled_date": "2026-08-04"
     }
   ],
-  "last_update": "2026-11-30T09:19:10.437000+08:00",
-  "total": 467,
+  "last_update": "2026-11-30T20:06:15.147847+08:00",
+  "total": 468,
   "date": "2026-08-04"
 }

@@ -3,11 +3,18 @@
   "date": "2026-11-30",
   "date_range": {
     "start": "2026-11-27",
-    "end": "2026-11-29"
+    "end": "2026-11-30"
   },
-  "total": 17,
+  "total": 18,
   "failed_exchanges": [],
   "notices": [
+    {
+      "exchange": "CZCE",
+      "exchange_name": "郑商所",
+      "title": "关于调整指定菜籽油、菜籽粕交割仓（厂）库的公告",
+      "notice_date": "2026-11-30",
+      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/11/d2fbf84ab0674938b2f4c00faf933f5b.htm"
+    },
     {
       "exchange": "CZCE",
       "exchange_name": "郑商所",
