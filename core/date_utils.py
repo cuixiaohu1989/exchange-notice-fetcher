@@ -14,28 +14,27 @@ class SkipFetchException(Exception):
     pass
 
 
+# 滚动窗口天数：每次抓取最近 N 天（含当天）。
+# 设为 4 天可覆盖「当天 + 前 3 天」，既能抓到当天新通知，
+# 又能在单日/连续失败后自动补齐，且不依赖星期几判断。
+LOOKBACK_DAYS = 4
+
+
 def get_fetch_date_range() -> tuple[date, date]:
     """
-    根据今天星期几，返回需要获取的日期范围（闭区间）。
+    返回滚动抓取窗口（闭区间）：今天往前 LOOKBACK_DAYS 天 ~ 今天（含当天）。
 
-    - 周一: 上周五 ~ 上周日（3天）
-    - 周二~周五: 昨天 ~ 昨天（1天）
-    - 周六/周日: 抛出 SkipFetchException
+    设计要点（2026-11-30 修复"延迟一天"）：
+    - 旧逻辑 end=today-1，永远排除当天；周五发的通知周五抓不到，
+      周末又整体跳过，只能等下周一才抓到，表现为"延迟一天/几天"。
+    - 新逻辑窗口包含当天，且每天（含周末）都跑，当天通知当天即可入库。
+    - 窗口重叠部分由 merge_results.py 的 notice_key 去重，不会重复入库。
+    - 保留 SkipFetchException 定义以兼容旧 import，但不再抛出。
 
     Returns:
         (start_date, end_date) 闭区间
     """
     today = beijing_today()
-    weekday = today.weekday()  # 0=周一, 6=周日
-
-    if weekday in (5, 6):  # 周六或周日
-        raise SkipFetchException("Today is weekend, skip fetching")
-
-    if weekday == 0:  # 周一
-        start = today - timedelta(days=3)  # 上周五
-        end = today - timedelta(days=1)    # 上周日
-    else:  # 周二到周五：抓最近 3 天（容错单日/连续失败导致的数据丢失）
-        start = today - timedelta(days=3)
-        end = today - timedelta(days=1)
-
+    start = today - timedelta(days=LOOKBACK_DAYS - 1)
+    end = today
     return start, end
