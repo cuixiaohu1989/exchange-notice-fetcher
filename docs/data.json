@@ -1,6 +1,22 @@
 {
   "notices": [
     {
+      "exchange": "GFEX",
+      "exchange_name": "广期所",
+      "title": "关于调整碳酸锂期货指定交割库的公告",
+      "notice_date": "2026-12-01",
+      "link": "http://www.gfex.com.cn/gfex/tzts/202612/f006a88f195d4c03a790297083dbacaa.shtml",
+      "crawled_date": "2026-12-01"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于开展瓦楞原纸期货及期权业务全市场演练的通知",
+      "notice_date": "2026-12-01",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261201_834292.html",
+      "crawled_date": "2026-12-01"
+    },
+    {
       "exchange": "CZCE",
       "exchange_name": "郑商所",
       "title": "关于调整指定菜籽油、菜籽粕交割仓（厂）库的公告",
@@ -3745,7 +3761,7 @@
       "crawled_date": "2026-08-04"
     }
   ],
-  "last_update": "2026-11-30T20:06:15.147847+08:00",
-  "total": 468,
+  "last_update": "2026-12-01T16:57:57.003150+08:00",
+  "total": 470,
   "date": "2026-08-04"
 }

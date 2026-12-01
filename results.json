@@ -1,11 +1,11 @@
 {
   "status": "success",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "date_range": {
-    "start": "2026-11-27",
-    "end": "2026-11-30"
+    "start": "2026-11-28",
+    "end": "2026-12-01"
   },
-  "total": 18,
+  "total": 3,
   "failed_exchanges": [],
   "notices": [
     {
@@ -16,123 +16,18 @@
       "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/11/d2fbf84ab0674938b2f4c00faf933f5b.htm"
     },
     {
-      "exchange": "CZCE",
-      "exchange_name": "郑商所",
-      "title": "风险提示函",
-      "notice_date": "2026-11-27",
-      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/11/e351da9c382d41d39f4526b1b1817273.htm"
-    },
-    {
-      "exchange": "CZCE",
-      "exchange_name": "郑商所",
-      "title": "关于举办2026年油脂油料期货分析师培训的通知",
-      "notice_date": "2026-11-27",
-      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/11/d6ef3573376e433694e47d0e7325eea1.htm"
-    },
-    {
       "exchange": "GFEX",
       "exchange_name": "广期所",
-      "title": "关于调整多晶硅期货相关合约交易限额的通知",
-      "notice_date": "2026-11-27",
-      "link": "http://www.gfex.com.cn/gfex/tzts/202611/950a10efef674dfebeb039677282c2f5.shtml"
-    },
-    {
-      "exchange": "CFFEX",
-      "exchange_name": "中金所",
-      "title": "关于增加5年期国债期货合约可交割国债的通知",
-      "notice_date": "2026-11-27",
-      "link": "http://www.cffex.com.cn/cn/jystz/20261127/48895.html"
-    },
-    {
-      "exchange": "INE",
-      "exchange_name": "上期能源",
-      "title": "关于同意中金期货有限公司退会的公告",
-      "notice_date": "2026-11-27",
-      "link": "https://www.ine.cn/publicnotice/notice/202611/t20261127_834249.html"
+      "title": "关于调整碳酸锂期货指定交割库的公告",
+      "notice_date": "2026-12-01",
+      "link": "http://www.gfex.com.cn/gfex/tzts/202612/f006a88f195d4c03a790297083dbacaa.shtml"
     },
     {
       "exchange": "SHFE",
       "exchange_name": "上期所",
-      "title": "关于对部分客户采取限制开仓监管措施的公告",
-      "notice_date": "2026-11-27",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202611/t20261127_834282.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "关于开展瓦楞原纸期货、期权品种做市商招募工作的通知",
-      "notice_date": "2026-11-27",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202611/t20261127_834278.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "关于征集瓦楞原纸期货交割商品的通知",
-      "notice_date": "2026-11-27",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202611/t20261127_834273.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "关于征集瓦楞原纸期货交割库的通知",
-      "notice_date": "2026-11-27",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202611/t20261127_834272.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "关于瓦楞原纸期权上市交易有关事项的通知",
-      "notice_date": "2026-11-27",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202611/t20261127_834271.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "关于瓦楞原纸期货上市交易有关事项的通知",
-      "notice_date": "2026-11-27",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202611/t20261127_834270.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "上海期货交易所关于发布瓦楞原纸期货合约、期权合约和业务细则的公告",
-      "notice_date": "2026-11-27",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202611/t20261127_834269.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "上海国际能源交易中心发布关于同意中金期货有限公司退会的公告",
-      "notice_date": "2026-11-27",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202611/t20261127_834250.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "关于同意中金期货有限公司退会的公告",
-      "notice_date": "2026-11-27",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202611/t20261127_834244.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "关于同意复瑞渤商贸（上海）有限公司退会的公告",
-      "notice_date": "2026-11-27",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202611/t20261127_834243.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "关于同意富国基金管理有限公司退会的公告",
-      "notice_date": "2026-11-27",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202611/t20261127_834242.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "关于同意中储发展股份有限公司退会的公告",
-      "notice_date": "2026-11-27",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202611/t20261127_834241.html"
+      "title": "关于开展瓦楞原纸期货及期权业务全市场演练的通知",
+      "notice_date": "2026-12-01",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261201_834292.html"
     }
   ]
 }
