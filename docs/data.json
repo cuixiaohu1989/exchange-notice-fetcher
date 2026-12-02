@@ -1,6 +1,14 @@
 {
   "notices": [
     {
+      "exchange": "CZCE",
+      "exchange_name": "郑商所",
+      "title": "关于举办2026年白糖期货分析师培训的通知",
+      "notice_date": "2026-12-02",
+      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/2e5603c2876441039d26a33915733ae8.htm",
+      "crawled_date": "2026-12-02"
+    },
+    {
       "exchange": "GFEX",
       "exchange_name": "广期所",
       "title": "关于调整碳酸锂期货指定交割库的公告",
@@ -3761,7 +3769,7 @@
       "crawled_date": "2026-08-04"
     }
   ],
-  "last_update": "2026-12-01T16:57:57.003150+08:00",
-  "total": 470,
+  "last_update": "2026-12-02T23:36:38.974231+08:00",
+  "total": 471,
   "date": "2026-08-04"
 }

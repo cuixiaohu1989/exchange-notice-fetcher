@@ -1,13 +1,20 @@
 {
   "status": "success",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "date_range": {
-    "start": "2026-11-28",
-    "end": "2026-12-01"
+    "start": "2026-11-29",
+    "end": "2026-12-02"
   },
-  "total": 3,
+  "total": 4,
   "failed_exchanges": [],
   "notices": [
+    {
+      "exchange": "CZCE",
+      "exchange_name": "郑商所",
+      "title": "关于举办2026年白糖期货分析师培训的通知",
+      "notice_date": "2026-12-02",
+      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/2e5603c2876441039d26a33915733ae8.htm"
+    },
     {
       "exchange": "CZCE",
       "exchange_name": "郑商所",
