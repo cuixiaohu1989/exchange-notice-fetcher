@@ -1,13 +1,20 @@
 {
   "status": "success",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "date_range": {
-    "start": "2026-12-01",
-    "end": "2026-12-04"
+    "start": "2026-12-02",
+    "end": "2026-12-05"
   },
-  "total": 3,
+  "total": 4,
   "failed_exchanges": [],
   "notices": [
+    {
+      "exchange": "CZCE",
+      "exchange_name": "郑商所",
+      "title": "关于动力煤期货2712合约有关事项的公告",
+      "notice_date": "2026-12-04",
+      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/1d167b5a590d4f089719714c90bb5fec.htm"
+    },
     {
       "exchange": "CZCE",
       "exchange_name": "郑商所",
@@ -18,16 +25,16 @@
     {
       "exchange": "GFEX",
       "exchange_name": "广期所",
-      "title": "关于调整碳酸锂期货指定交割库的公告",
-      "notice_date": "2026-12-01",
-      "link": "http://www.gfex.com.cn/gfex/tzts/202612/f006a88f195d4c03a790297083dbacaa.shtml"
+      "title": "关于调整多晶硅期货注册品牌的公告",
+      "notice_date": "2026-12-04",
+      "link": "http://www.gfex.com.cn/gfex/tzts/202612/372a77a02dc842f39abee4fe617846e5.shtml"
     },
     {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "关于开展瓦楞原纸期货及期权业务全市场演练的通知",
-      "notice_date": "2026-12-01",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261201_834292.html"
+      "exchange": "INE",
+      "exchange_name": "上期能源",
+      "title": "关于对部分客户采取限制开仓监管措施的公告",
+      "notice_date": "2026-12-04",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261204_834338.html"
     }
   ]
 }

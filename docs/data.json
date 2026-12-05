@@ -3,6 +3,30 @@
     {
       "exchange": "CZCE",
       "exchange_name": "郑商所",
+      "title": "关于动力煤期货2712合约有关事项的公告",
+      "notice_date": "2026-12-04",
+      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/1d167b5a590d4f089719714c90bb5fec.htm",
+      "crawled_date": "2026-12-05"
+    },
+    {
+      "exchange": "GFEX",
+      "exchange_name": "广期所",
+      "title": "关于调整多晶硅期货注册品牌的公告",
+      "notice_date": "2026-12-04",
+      "link": "http://www.gfex.com.cn/gfex/tzts/202612/372a77a02dc842f39abee4fe617846e5.shtml",
+      "crawled_date": "2026-12-05"
+    },
+    {
+      "exchange": "INE",
+      "exchange_name": "上期能源",
+      "title": "关于对部分客户采取限制开仓监管措施的公告",
+      "notice_date": "2026-12-04",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261204_834338.html",
+      "crawled_date": "2026-12-05"
+    },
+    {
+      "exchange": "CZCE",
+      "exchange_name": "郑商所",
       "title": "关于举办2026年白糖期货分析师培训的通知",
       "notice_date": "2026-12-02",
       "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/2e5603c2876441039d26a33915733ae8.htm",
@@ -3769,7 +3793,7 @@
       "crawled_date": "2026-08-04"
     }
   ],
-  "last_update": "2026-12-04T04:13:47.558446+08:00",
-  "total": 471,
+  "last_update": "2026-12-05T09:47:29.247809+08:00",
+  "total": 474,
   "date": "2026-08-04"
 }
