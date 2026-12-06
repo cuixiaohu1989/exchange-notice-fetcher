@@ -1,11 +1,11 @@
 {
   "status": "success",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "date_range": {
-    "start": "2026-12-02",
-    "end": "2026-12-05"
+    "start": "2026-12-03",
+    "end": "2026-12-06"
   },
-  "total": 4,
+  "total": 3,
   "failed_exchanges": [],
   "notices": [
     {
@@ -14,13 +14,6 @@
       "title": "关于动力煤期货2712合约有关事项的公告",
       "notice_date": "2026-12-04",
       "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/1d167b5a590d4f089719714c90bb5fec.htm"
-    },
-    {
-      "exchange": "CZCE",
-      "exchange_name": "郑商所",
-      "title": "关于举办2026年白糖期货分析师培训的通知",
-      "notice_date": "2026-12-02",
-      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/2e5603c2876441039d26a33915733ae8.htm"
     },
     {
       "exchange": "GFEX",
