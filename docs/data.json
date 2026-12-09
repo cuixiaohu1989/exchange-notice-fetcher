@@ -3,6 +3,54 @@
     {
       "exchange": "CZCE",
       "exchange_name": "郑商所",
+      "title": "关于取消指定棉纱交割厂库资格的公告",
+      "notice_date": "2026-12-08",
+      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/b1f1cede302e4c329c246cf0eb2f0e6b.htm",
+      "crawled_date": "2026-12-09"
+    },
+    {
+      "exchange": "GFEX",
+      "exchange_name": "广期所",
+      "title": "关于调整工业硅期货指定交割厂库的公告",
+      "notice_date": "2026-12-08",
+      "link": "http://www.gfex.com.cn/gfex/tzts/202612/24f8f6bc75e0482788a0933df77863f6.shtml",
+      "crawled_date": "2026-12-09"
+    },
+    {
+      "exchange": "INE",
+      "exchange_name": "上期能源",
+      "title": "关于2026年11月自律监管信息的公告",
+      "notice_date": "2026-12-08",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261208_834372.html",
+      "crawled_date": "2026-12-09"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于对部分客户采取限制开仓监管措施的公告",
+      "notice_date": "2026-12-08",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261208_834382.html",
+      "crawled_date": "2026-12-09"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于2026年11月自律监管信息的公告",
+      "notice_date": "2026-12-08",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261208_834370.html",
+      "crawled_date": "2026-12-09"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于取消广东广物物流有限公司螺纹钢和热轧卷板期货交割仓库资格的公告",
+      "notice_date": "2026-12-08",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261208_834369.html",
+      "crawled_date": "2026-12-09"
+    },
+    {
+      "exchange": "CZCE",
+      "exchange_name": "郑商所",
       "title": "关于郑商所举办2026年高级分析师培训班的通知",
       "notice_date": "2026-12-07",
       "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/90f4145c5f6a4ac49ccca5e8b64a1439.htm",
@@ -3833,7 +3881,7 @@
       "crawled_date": "2026-08-04"
     }
   ],
-  "last_update": "2026-12-08T14:27:33.165173+08:00",
-  "total": 479,
+  "last_update": "2026-12-09T12:09:01.697888+08:00",
+  "total": 485,
   "date": "2026-08-04"
 }
