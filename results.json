@@ -1,13 +1,20 @@
 {
   "status": "success",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "date_range": {
-    "start": "2026-12-06",
-    "end": "2026-12-09"
+    "start": "2026-12-07",
+    "end": "2026-12-10"
   },
-  "total": 11,
+  "total": 13,
   "failed_exchanges": [],
   "notices": [
+    {
+      "exchange": "CZCE",
+      "exchange_name": "郑商所",
+      "title": "关于发布《郑州商品交易所干制红枣期货业务细则》修订案的公告",
+      "notice_date": "2026-12-10",
+      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/e335a1df9ca54988969a85268e80fffe.htm"
+    },
     {
       "exchange": "CZCE",
       "exchange_name": "郑商所",
@@ -28,6 +35,13 @@
       "title": "关于调整工业硅期货指定交割厂库的公告",
       "notice_date": "2026-12-08",
       "link": "http://www.gfex.com.cn/gfex/tzts/202612/24f8f6bc75e0482788a0933df77863f6.shtml"
+    },
+    {
+      "exchange": "INE",
+      "exchange_name": "上期能源",
+      "title": "关于对部分客户采取限制开仓监管措施的公告",
+      "notice_date": "2026-12-10",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261210_834406.html"
     },
     {
       "exchange": "INE",
