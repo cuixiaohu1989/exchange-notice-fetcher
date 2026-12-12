@@ -145,6 +145,38 @@
       "crawled_date": "2026-12-11"
     },
     {
+      "exchange": "INE",
+      "exchange_name": "上期能源",
+      "title": "关于就期货公司从事期货做市交易和衍生品对冲交易业务修订《上海国际能源交易中心交易细则》等相关业务规则公开征求意见的公告",
+      "notice_date": "2026-12-11",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261211_834421.html",
+      "crawled_date": "2026-12-12"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于公布瓦楞原纸期货、期权品种做市商名单的公告",
+      "notice_date": "2026-12-11",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261211_834438.html",
+      "crawled_date": "2026-12-12"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "上海国际能源交易中心发布关于就期货公司从事期货做市交易和衍生品对冲交易业务修订《上海国际能源交易中心交易细则》等相关业务规则公开征求意见的公告",
+      "notice_date": "2026-12-11",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261211_834439.html",
+      "crawled_date": "2026-12-12"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于就期货公司从事期货做市交易和衍生品对冲交易业务修订《上海期货交易所交易管理办法》等相关业务规则公开征求意见的公告",
+      "notice_date": "2026-12-11",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261211_834440.html",
+      "crawled_date": "2026-12-12"
+    },
+    {
       "exchange": "CZCE",
       "exchange_name": "郑商所",
       "title": "关于发布《郑州商品交易所干制红枣期货业务细则》修订案的公告",
@@ -4049,7 +4081,7 @@
       "crawled_date": "2026-08-04"
     }
   ],
-  "last_update": "2026-12-11T17:45:27.268986+08:00",
-  "total": 506,
+  "last_update": "2026-12-12T18:07:16.525393+08:00",
+  "total": 510,
   "date": "2026-08-04"
 }

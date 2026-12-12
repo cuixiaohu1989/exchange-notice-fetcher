@@ -1,11 +1,11 @@
 {
   "status": "success",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "date_range": {
-    "start": "2026-12-08",
-    "end": "2026-12-11"
+    "start": "2026-12-09",
+    "end": "2026-12-12"
   },
-  "total": 27,
+  "total": 25,
   "failed_exchanges": [],
   "notices": [
     {
@@ -37,13 +37,6 @@
       "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/e335a1df9ca54988969a85268e80fffe.htm"
     },
     {
-      "exchange": "CZCE",
-      "exchange_name": "郑商所",
-      "title": "关于取消指定棉纱交割厂库资格的公告",
-      "notice_date": "2026-12-08",
-      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/b1f1cede302e4c329c246cf0eb2f0e6b.htm"
-    },
-    {
       "exchange": "GFEX",
       "exchange_name": "广期所",
       "title": "关于就修订《广州期货交易所交易管理办法》等三项业务规则公开征求意见的公告",
@@ -56,13 +49,6 @@
       "title": "关于多晶硅期货PS2712合约、碳酸锂期货LC2712合约有关事项的公告",
       "notice_date": "2026-12-10",
       "link": "http://www.gfex.com.cn/gfex/tzts/202612/1eda07364d79425ab1a7ad0589bc75b0.shtml"
-    },
-    {
-      "exchange": "GFEX",
-      "exchange_name": "广期所",
-      "title": "关于调整工业硅期货指定交割厂库的公告",
-      "notice_date": "2026-12-08",
-      "link": "http://www.gfex.com.cn/gfex/tzts/202612/24f8f6bc75e0482788a0933df77863f6.shtml"
     },
     {
       "exchange": "DCE",
@@ -116,16 +102,23 @@
     {
       "exchange": "INE",
       "exchange_name": "上期能源",
+      "title": "关于就期货公司从事期货做市交易和衍生品对冲交易业务修订《上海国际能源交易中心交易细则》等相关业务规则公开征求意见的公告",
+      "notice_date": "2026-12-11",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261211_834421.html"
+    },
+    {
+      "exchange": "INE",
+      "exchange_name": "上期能源",
       "title": "关于对部分客户采取限制开仓监管措施的公告",
       "notice_date": "2026-12-10",
       "link": "https://www.ine.cn/publicnotice/notice/202612/t20261210_834406.html"
     },
     {
-      "exchange": "INE",
-      "exchange_name": "上期能源",
-      "title": "关于2026年11月自律监管信息的公告",
-      "notice_date": "2026-12-08",
-      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261208_834372.html"
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于公布瓦楞原纸期货、期权品种做市商名单的公告",
+      "notice_date": "2026-12-11",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261211_834438.html"
     },
     {
       "exchange": "SHFE",
@@ -179,23 +172,16 @@
     {
       "exchange": "SHFE",
       "exchange_name": "上期所",
-      "title": "关于对部分客户采取限制开仓监管措施的公告",
-      "notice_date": "2026-12-08",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261208_834382.html"
+      "title": "上海国际能源交易中心发布关于就期货公司从事期货做市交易和衍生品对冲交易业务修订《上海国际能源交易中心交易细则》等相关业务规则公开征求意见的公告",
+      "notice_date": "2026-12-11",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261211_834439.html"
     },
     {
       "exchange": "SHFE",
       "exchange_name": "上期所",
-      "title": "关于2026年11月自律监管信息的公告",
-      "notice_date": "2026-12-08",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261208_834370.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "关于取消广东广物物流有限公司螺纹钢和热轧卷板期货交割仓库资格的公告",
-      "notice_date": "2026-12-08",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261208_834369.html"
+      "title": "关于就期货公司从事期货做市交易和衍生品对冲交易业务修订《上海期货交易所交易管理办法》等相关业务规则公开征求意见的公告",
+      "notice_date": "2026-12-11",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261211_834440.html"
     }
   ]
 }
