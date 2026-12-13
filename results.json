@@ -1,9 +1,9 @@
 {
   "status": "success",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "date_range": {
-    "start": "2026-12-09",
-    "end": "2026-12-12"
+    "start": "2026-12-10",
+    "end": "2026-12-13"
   },
   "total": 25,
   "failed_exchanges": [],
