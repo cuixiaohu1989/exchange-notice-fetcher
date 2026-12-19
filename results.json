@@ -1,11 +1,11 @@
 {
   "status": "success",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "date_range": {
-    "start": "2026-12-16",
-    "end": "2026-12-19"
+    "start": "2026-12-17",
+    "end": "2026-12-20"
   },
-  "total": 18,
+  "total": 14,
   "failed_exchanges": [],
   "notices": [
     {
@@ -35,34 +35,6 @@
       "title": "关于举办广期所“新能源·向未来”铂、钯产业专题培训的通知",
       "notice_date": "2026-12-17",
       "link": "http://www.gfex.com.cn/gfex/tzts/202612/4aa63852613042adb88f73d91bc95daa.shtml"
-    },
-    {
-      "exchange": "DCE",
-      "exchange_name": "大商所",
-      "title": "关于暂停棕榈油、豆油指定交割仓库的公告",
-      "notice_date": "2026-12-16",
-      "link": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625430.html"
-    },
-    {
-      "exchange": "DCE",
-      "exchange_name": "大商所",
-      "title": "关于调整黄大豆2号指定交割仓库的公告",
-      "notice_date": "2026-12-16",
-      "link": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625426.html"
-    },
-    {
-      "exchange": "DCE",
-      "exchange_name": "大商所",
-      "title": "关于暂停黄大豆1号指定交割仓库的公告",
-      "notice_date": "2026-12-16",
-      "link": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625422.html"
-    },
-    {
-      "exchange": "DCE",
-      "exchange_name": "大商所",
-      "title": "关于暂停玉米指定交割仓库的公告",
-      "notice_date": "2026-12-16",
-      "link": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625418.html"
     },
     {
       "exchange": "CFFEX",
