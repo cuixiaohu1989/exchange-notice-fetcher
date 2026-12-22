@@ -1,6 +1,22 @@
 {
   "notices": [
     {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "违规处理决定公告",
+      "notice_date": "2026-12-22",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261222_834582.html",
+      "crawled_date": "2026-12-23"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于同意白银有色金属公司（会员号0026）退会的公告",
+      "notice_date": "2026-12-22",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261222_834580.html",
+      "crawled_date": "2026-12-23"
+    },
+    {
       "exchange": "CZCE",
       "exchange_name": "郑商所",
       "title": "关于公示第九届“郑商所杯”大学生金融衍生品专业能力大赛获奖名单的公告",
@@ -4377,7 +4393,7 @@
       "crawled_date": "2026-08-04"
     }
   ],
-  "last_update": "2026-12-22T09:25:37.985834+08:00",
-  "total": 547,
+  "last_update": "2026-12-23T07:50:28.611162+08:00",
+  "total": 549,
   "date": "2026-08-04"
 }

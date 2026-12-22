@@ -1,11 +1,11 @@
 {
   "status": "success",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "date_range": {
-    "start": "2026-12-19",
-    "end": "2026-12-22"
+    "start": "2026-12-20",
+    "end": "2026-12-23"
   },
-  "total": 3,
+  "total": 6,
   "failed_exchanges": [],
   "notices": [
     {
@@ -14,6 +14,27 @@
       "title": "关于公示第九届“郑商所杯”大学生金融衍生品专业能力大赛获奖名单的公告",
       "notice_date": "2026-12-21",
       "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/fbe6b82f6b3a444fa0769ad3d2233e5d.htm"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "违规处理决定公告",
+      "notice_date": "2026-12-22",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261222_834582.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "违规处理决定公告",
+      "notice_date": "2026-12-22",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261222_834581.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于同意白银有色金属公司（会员号0026）退会的公告",
+      "notice_date": "2026-12-22",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261222_834580.html"
     },
     {
       "exchange": "SHFE",
