@@ -1,11 +1,11 @@
 {
   "status": "success",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "date_range": {
-    "start": "2026-12-20",
-    "end": "2026-12-23"
+    "start": "2026-12-21",
+    "end": "2026-12-24"
   },
-  "total": 6,
+  "total": 10,
   "failed_exchanges": [],
   "notices": [
     {
@@ -14,6 +14,34 @@
       "title": "关于公示第九届“郑商所杯”大学生金融衍生品专业能力大赛获奖名单的公告",
       "notice_date": "2026-12-21",
       "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/fbe6b82f6b3a444fa0769ad3d2233e5d.htm"
+    },
+    {
+      "exchange": "INE",
+      "exchange_name": "上期能源",
+      "title": "关于对部分客户采取限制开仓监管措施的公告",
+      "notice_date": "2026-12-23",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261223_834601.html"
+    },
+    {
+      "exchange": "INE",
+      "exchange_name": "上期能源",
+      "title": "关于交易系统测试的通知",
+      "notice_date": "2026-12-23",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261223_834595.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于同意浙江伟明盛青能源新材料有限公司“WMSQ”牌电解镍（电积工艺）注册的公告",
+      "notice_date": "2026-12-23",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261223_834599.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于交易系统测试的通知",
+      "notice_date": "2026-12-23",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261223_834596.html"
     },
     {
       "exchange": "SHFE",

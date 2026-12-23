@@ -1,6 +1,38 @@
 {
   "notices": [
     {
+      "exchange": "INE",
+      "exchange_name": "上期能源",
+      "title": "关于对部分客户采取限制开仓监管措施的公告",
+      "notice_date": "2026-12-23",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261223_834601.html",
+      "crawled_date": "2026-12-24"
+    },
+    {
+      "exchange": "INE",
+      "exchange_name": "上期能源",
+      "title": "关于交易系统测试的通知",
+      "notice_date": "2026-12-23",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261223_834595.html",
+      "crawled_date": "2026-12-24"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于同意浙江伟明盛青能源新材料有限公司“WMSQ”牌电解镍（电积工艺）注册的公告",
+      "notice_date": "2026-12-23",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261223_834599.html",
+      "crawled_date": "2026-12-24"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于交易系统测试的通知",
+      "notice_date": "2026-12-23",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261223_834596.html",
+      "crawled_date": "2026-12-24"
+    },
+    {
       "exchange": "SHFE",
       "exchange_name": "上期所",
       "title": "违规处理决定公告",
@@ -4393,7 +4425,7 @@
       "crawled_date": "2026-08-04"
     }
   ],
-  "last_update": "2026-12-23T07:50:28.611162+08:00",
-  "total": 549,
+  "last_update": "2026-12-24T07:46:21.731495+08:00",
+  "total": 553,
   "date": "2026-08-04"
 }
