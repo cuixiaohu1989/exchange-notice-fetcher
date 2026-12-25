@@ -1,13 +1,83 @@
 {
   "status": "success",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "date_range": {
-    "start": "2026-12-22",
-    "end": "2026-12-25"
+    "start": "2026-12-23",
+    "end": "2026-12-26"
   },
-  "total": 7,
+  "total": 19,
   "failed_exchanges": [],
   "notices": [
+    {
+      "exchange": "CZCE",
+      "exchange_name": "郑商所",
+      "title": "关于有价证券作为保证金业务有关事项的通知",
+      "notice_date": "2026-12-25",
+      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/84a05546858848d18d153dc629601192.htm"
+    },
+    {
+      "exchange": "CZCE",
+      "exchange_name": "郑商所",
+      "title": "关于发布《郑州商品交易所期货结算管理办法》修订案的公告",
+      "notice_date": "2026-12-25",
+      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/f4fd1a9666d14f428ce39906c7fb9909.htm"
+    },
+    {
+      "exchange": "GFEX",
+      "exchange_name": "广期所",
+      "title": "关于有价证券作为保证金业务有关事项的通知",
+      "notice_date": "2026-12-25",
+      "link": "http://www.gfex.com.cn/gfex/tzts/202612/66cc1d021fe1496b82da50a2d6d98d04.shtml"
+    },
+    {
+      "exchange": "GFEX",
+      "exchange_name": "广期所",
+      "title": "关于调整多晶硅期货相关合约交易手续费标准的通知",
+      "notice_date": "2026-12-25",
+      "link": "http://www.gfex.com.cn/gfex/tzts/202612/86d20337c24e445daa9d641174e270e5.shtml"
+    },
+    {
+      "exchange": "GFEX",
+      "exchange_name": "广期所",
+      "title": "关于调整工业硅期货指定交割仓库的公告",
+      "notice_date": "2026-12-25",
+      "link": "http://www.gfex.com.cn/gfex/tzts/202612/daa724c13fc64262a44a0554bf3a2cf4.shtml"
+    },
+    {
+      "exchange": "CFFEX",
+      "exchange_name": "中金所",
+      "title": "关于有价证券作为保证金业务有关事项的通知",
+      "notice_date": "2026-12-25",
+      "link": "http://www.cffex.com.cn/cn/jystz/20261225/48991.html"
+    },
+    {
+      "exchange": "CFFEX",
+      "exchange_name": "中金所",
+      "title": "关于修订《中国金融期货交易所结算细则》的通知",
+      "notice_date": "2026-12-25",
+      "link": "http://www.cffex.com.cn/cn/jystz/20261225/48990.html"
+    },
+    {
+      "exchange": "INE",
+      "exchange_name": "上期能源",
+      "title": "关于对部分客户采取限制开仓监管措施的公告",
+      "notice_date": "2026-12-25",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261225_834657.html"
+    },
+    {
+      "exchange": "INE",
+      "exchange_name": "上期能源",
+      "title": "关于有价证券作为保证金业务有关事项的通知",
+      "notice_date": "2026-12-25",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261225_834651.html"
+    },
+    {
+      "exchange": "INE",
+      "exchange_name": "上期能源",
+      "title": "关于发布《上海国际能源交易中心结算细则（修订案）》的公告",
+      "notice_date": "2026-12-25",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261225_834637.html"
+    },
     {
       "exchange": "INE",
       "exchange_name": "上期能源",
@@ -25,6 +95,41 @@
     {
       "exchange": "SHFE",
       "exchange_name": "上期所",
+      "title": "关于有价证券作为保证金业务有关事项的通知",
+      "notice_date": "2026-12-25",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261225_834653.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "上海国际能源交易中心发布关于有价证券作为保证金业务有关事项的通知",
+      "notice_date": "2026-12-25",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261225_834652.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于发布《上海期货交易所结算管理办法（修订案）》的公告",
+      "notice_date": "2026-12-25",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261225_834639.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "上海国际能源交易中心发布关于《上海国际能源交易中心结算细则（修订案）》的公告",
+      "notice_date": "2026-12-25",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261225_834638.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于同意江苏永钢集团有限公司、山西太钢不锈钢股份有限公司变更在我所注册产品标牌的公告",
+      "notice_date": "2026-12-25",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261225_834636.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
       "title": "关于同意浙江伟明盛青能源新材料有限公司“WMSQ”牌电解镍（电积工艺）注册的公告",
       "notice_date": "2026-12-23",
       "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261223_834599.html"
@@ -35,27 +140,6 @@
       "title": "关于交易系统测试的通知",
       "notice_date": "2026-12-23",
       "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261223_834596.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "违规处理决定公告",
-      "notice_date": "2026-12-22",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261222_834582.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "违规处理决定公告",
-      "notice_date": "2026-12-22",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261222_834581.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "关于同意白银有色金属公司（会员号0026）退会的公告",
-      "notice_date": "2026-12-22",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261222_834580.html"
     }
   ]
 }
