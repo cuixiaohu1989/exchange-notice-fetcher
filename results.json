@@ -1,11 +1,11 @@
 {
   "status": "success",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "date_range": {
-    "start": "2026-12-23",
-    "end": "2026-12-26"
+    "start": "2026-12-24",
+    "end": "2026-12-27"
   },
-  "total": 19,
+  "total": 15,
   "failed_exchanges": [],
   "notices": [
     {
@@ -79,20 +79,6 @@
       "link": "https://www.ine.cn/publicnotice/notice/202612/t20261225_834637.html"
     },
     {
-      "exchange": "INE",
-      "exchange_name": "上期能源",
-      "title": "关于对部分客户采取限制开仓监管措施的公告",
-      "notice_date": "2026-12-23",
-      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261223_834601.html"
-    },
-    {
-      "exchange": "INE",
-      "exchange_name": "上期能源",
-      "title": "关于交易系统测试的通知",
-      "notice_date": "2026-12-23",
-      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261223_834595.html"
-    },
-    {
       "exchange": "SHFE",
       "exchange_name": "上期所",
       "title": "关于有价证券作为保证金业务有关事项的通知",
@@ -126,20 +112,6 @@
       "title": "关于同意江苏永钢集团有限公司、山西太钢不锈钢股份有限公司变更在我所注册产品标牌的公告",
       "notice_date": "2026-12-25",
       "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261225_834636.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "关于同意浙江伟明盛青能源新材料有限公司“WMSQ”牌电解镍（电积工艺）注册的公告",
-      "notice_date": "2026-12-23",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261223_834599.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "关于交易系统测试的通知",
-      "notice_date": "2026-12-23",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261223_834596.html"
     }
   ]
 }
