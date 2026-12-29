@@ -3,6 +3,38 @@
     {
       "exchange": "CZCE",
       "exchange_name": "郑商所",
+      "title": "关于2027年元旦休市期间风险提示的函",
+      "notice_date": "2026-12-28",
+      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/c3e9f7cbc0804a01adb24a4d6a645601.htm",
+      "crawled_date": "2026-12-29"
+    },
+    {
+      "exchange": "INE",
+      "exchange_name": "上期能源",
+      "title": "关于2027年元旦期间有关工作安排的通知",
+      "notice_date": "2026-12-28",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261228_834673.html",
+      "crawled_date": "2026-12-29"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于2027年元旦期间有关工作安排的通知",
+      "notice_date": "2026-12-28",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261228_834672.html",
+      "crawled_date": "2026-12-29"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "违规处理决定公告",
+      "notice_date": "2026-12-28",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261228_834661.html",
+      "crawled_date": "2026-12-29"
+    },
+    {
+      "exchange": "CZCE",
+      "exchange_name": "郑商所",
       "title": "关于有价证券作为保证金业务有关事项的通知",
       "notice_date": "2026-12-25",
       "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/84a05546858848d18d153dc629601192.htm",
@@ -4545,7 +4577,7 @@
       "crawled_date": "2026-08-04"
     }
   ],
-  "last_update": "2026-12-28T06:52:23.262191+08:00",
-  "total": 568,
+  "last_update": "2026-12-29T10:23:39.039584+08:00",
+  "total": 572,
   "date": "2026-08-04"
 }
