@@ -3,6 +3,54 @@
     {
       "exchange": "CZCE",
       "exchange_name": "郑商所",
+      "title": "关于2027年元旦期间夜盘交易时间提示的通知",
+      "notice_date": "2026-12-29",
+      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/965b4aad81c442a18596c2acd7c32de0.htm",
+      "crawled_date": "2026-12-30"
+    },
+    {
+      "exchange": "GFEX",
+      "exchange_name": "广期所",
+      "title": "关于部分品种做市商增补名单的公告",
+      "notice_date": "2026-12-29",
+      "link": "http://www.gfex.com.cn/gfex/tzts/202612/37ee447eaa8b4db0a367898d731ad504.shtml",
+      "crawled_date": "2026-12-30"
+    },
+    {
+      "exchange": "GFEX",
+      "exchange_name": "广期所",
+      "title": "关于公布碳酸锂期货做市商名单的公告",
+      "notice_date": "2026-12-29",
+      "link": "http://www.gfex.com.cn/gfex/tzts/202612/078fb6b0aa344d3286fa8a97fc0d99f1.shtml",
+      "crawled_date": "2026-12-30"
+    },
+    {
+      "exchange": "INE",
+      "exchange_name": "上期能源",
+      "title": "关于对部分客户采取限制开仓监管措施的公告",
+      "notice_date": "2026-12-29",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261229_834688.html",
+      "crawled_date": "2026-12-30"
+    },
+    {
+      "exchange": "INE",
+      "exchange_name": "上期能源",
+      "title": "关于同意泰华树胶（大众）有限公司、广垦橡胶（泰东）有限公司、新同泰橡胶有限公司变更20号胶产品标识的公告",
+      "notice_date": "2026-12-29",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261229_834680.html",
+      "crawled_date": "2026-12-30"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "上海国际能源交易中心发布关于同意泰华树胶（大众）有限公司、广垦橡胶（泰东）有限公司、新同泰橡胶有限公司变更20号胶产品标识的公告",
+      "notice_date": "2026-12-29",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261229_834681.html",
+      "crawled_date": "2026-12-30"
+    },
+    {
+      "exchange": "CZCE",
+      "exchange_name": "郑商所",
       "title": "关于2027年元旦休市期间风险提示的函",
       "notice_date": "2026-12-28",
       "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/c3e9f7cbc0804a01adb24a4d6a645601.htm",
@@ -31,6 +79,22 @@
       "notice_date": "2026-12-28",
       "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261228_834661.html",
       "crawled_date": "2026-12-29"
+    },
+    {
+      "exchange": "GFEX",
+      "exchange_name": "广期所",
+      "title": "关于加强2027年元旦节休市期间风险管理的通知",
+      "notice_date": "2026-12-28",
+      "link": "http://www.gfex.com.cn/gfex/tzts/202612/36db5ad2a2fb42a5b41bf5e87c34dca0.shtml",
+      "crawled_date": "2026-12-30"
+    },
+    {
+      "exchange": "GFEX",
+      "exchange_name": "广期所",
+      "title": "关于2027年1月期货品种做市合约和重点合约的公告",
+      "notice_date": "2026-12-28",
+      "link": "http://www.gfex.com.cn/gfex/tzts/202612/d51184610bd649479817ccd24761711b.shtml",
+      "crawled_date": "2026-12-30"
     },
     {
       "exchange": "CZCE",
@@ -4577,7 +4641,7 @@
       "crawled_date": "2026-08-04"
     }
   ],
-  "last_update": "2026-12-29T10:23:39.039584+08:00",
-  "total": 572,
+  "last_update": "2026-12-30T08:36:27.140115+08:00",
+  "total": 580,
   "date": "2026-08-04"
 }
