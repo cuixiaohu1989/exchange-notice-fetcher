@@ -3,6 +3,94 @@
     {
       "exchange": "CZCE",
       "exchange_name": "郑商所",
+      "title": "关于发布期货公司从事期货做市交易和衍生品对冲交易业务相关规则修订案的公告",
+      "notice_date": "2026-12-30",
+      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/5da0c230af604356ba98a4d65d10cae2.htm",
+      "crawled_date": "2026-12-31"
+    },
+    {
+      "exchange": "CZCE",
+      "exchange_name": "郑商所",
+      "title": "关于2026“高质量发展中的期货力量”征稿活动结果的公告",
+      "notice_date": "2026-12-30",
+      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/1be72af05554401cb27cb9a4884ab589.htm",
+      "crawled_date": "2026-12-31"
+    },
+    {
+      "exchange": "CZCE",
+      "exchange_name": "郑商所",
+      "title": "关于发布《郑州商品交易所菜籽粕期货业务细则》修订案的公告",
+      "notice_date": "2026-12-30",
+      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/c11011c756684d448c607ebb0e581e59.htm",
+      "crawled_date": "2026-12-31"
+    },
+    {
+      "exchange": "CZCE",
+      "exchange_name": "郑商所",
+      "title": "关于强麦、粳稻期货合约有关事项的通知",
+      "notice_date": "2026-12-30",
+      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/0fe72853c5e940b9a5267fb876e41211.htm",
+      "crawled_date": "2026-12-31"
+    },
+    {
+      "exchange": "CZCE",
+      "exchange_name": "郑商所",
+      "title": "纪律处分决定公告",
+      "notice_date": "2026-12-30",
+      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/18e568e30c524776b1d2de559a356318.htm",
+      "crawled_date": "2026-12-31"
+    },
+    {
+      "exchange": "CFFEX",
+      "exchange_name": "中金所",
+      "title": "关于修订《中国金融期货交易所交易细则》等业务规则的通知",
+      "notice_date": "2026-12-30",
+      "link": "http://www.cffex.com.cn/cn/jystz/20261230/49000.html",
+      "crawled_date": "2026-12-31"
+    },
+    {
+      "exchange": "CFFEX",
+      "exchange_name": "中金所",
+      "title": "关于修订《中国金融期货交易所国债作为保证金业务操作指引》等业务指引的通知",
+      "notice_date": "2026-12-30",
+      "link": "http://www.cffex.com.cn/cn/jystz/20261230/49005.html",
+      "crawled_date": "2026-12-31"
+    },
+    {
+      "exchange": "INE",
+      "exchange_name": "上期能源",
+      "title": "关于就期货公司从事期货做市交易和衍生品对冲交易业务修订《上海国际能源交易中心交易细则》等相关业务规则的公告",
+      "notice_date": "2026-12-30",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261230_834701.html",
+      "crawled_date": "2026-12-31"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于对部分客户采取限制开仓监管措施的公告",
+      "notice_date": "2026-12-30",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261230_834714.html",
+      "crawled_date": "2026-12-31"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于就期货公司从事期货做市交易和衍生品对冲交易业务修订《上海期货交易所交易管理办法》等相关业务规则的公告",
+      "notice_date": "2026-12-30",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261230_834705.html",
+      "crawled_date": "2026-12-31"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "上海国际能源交易中心发布关于就期货公司从事期货做市交易和衍生品对冲交易业务修订《上海国际能源交易中心交易细则》等相关业务规则的公告",
+      "notice_date": "2026-12-30",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261230_834702.html",
+      "crawled_date": "2026-12-31"
+    },
+    {
+      "exchange": "CZCE",
+      "exchange_name": "郑商所",
       "title": "关于2027年元旦期间夜盘交易时间提示的通知",
       "notice_date": "2026-12-29",
       "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/965b4aad81c442a18596c2acd7c32de0.htm",
@@ -4641,7 +4729,7 @@
       "crawled_date": "2026-08-04"
     }
   ],
-  "last_update": "2026-12-30T08:36:27.140115+08:00",
-  "total": 580,
+  "last_update": "2026-12-31T08:28:18.997455+08:00",
+  "total": 591,
   "date": "2026-08-04"
 }
