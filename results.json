@@ -1,13 +1,27 @@
 {
   "status": "success",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "date_range": {
-    "start": "2026-12-28",
-    "end": "2026-12-31"
+    "start": "2026-12-29",
+    "end": "2027-01-01"
   },
-  "total": 23,
+  "total": 51,
   "failed_exchanges": [],
   "notices": [
+    {
+      "exchange": "CZCE",
+      "exchange_name": "郑商所",
+      "title": "关于免收套保开仓、交割及仓单转让手续费的通知",
+      "notice_date": "2026-12-31",
+      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/f88643ab8a814ecc9240506ec109d904.htm"
+    },
+    {
+      "exchange": "CZCE",
+      "exchange_name": "郑商所",
+      "title": "关于暂停指定甲醇交割仓库期货交割业务的公告",
+      "notice_date": "2026-12-31",
+      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/fece262e018249e5af8ed35294015e4c.htm"
+    },
     {
       "exchange": "CZCE",
       "exchange_name": "郑商所",
@@ -72,11 +86,102 @@
       "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/965b4aad81c442a18596c2acd7c32de0.htm"
     },
     {
-      "exchange": "CZCE",
-      "exchange_name": "郑商所",
-      "title": "关于2027年元旦休市期间风险提示的函",
-      "notice_date": "2026-12-28",
-      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/c3e9f7cbc0804a01adb24a4d6a645601.htm"
+      "exchange": "GFEX",
+      "exchange_name": "广期所",
+      "title": "关于减免交割、期转现、仓单转让及套期保值手续费的通知",
+      "notice_date": "2026-12-31",
+      "link": "http://www.gfex.com.cn/gfex/tzts/202612/b92ede0545834ca39ab7bc23d02fa8bd.shtml"
+    },
+    {
+      "exchange": "GFEX",
+      "exchange_name": "广期所",
+      "title": "关于批准中金期货有限公司会员资格终止的公告",
+      "notice_date": "2026-12-30",
+      "link": "http://www.gfex.com.cn/gfex/tzts/202612/9423f3f0b9364b78943e652dc34c5d1f.shtml"
+    },
+    {
+      "exchange": "GFEX",
+      "exchange_name": "广期所",
+      "title": "关于修改《广州期货交易所交易管理办法》等三项业务规则的通知",
+      "notice_date": "2026-12-30",
+      "link": "http://www.gfex.com.cn/gfex/tzts/202612/7c9e3ca85fb94b0f8774fc2d22964cec.shtml"
+    },
+    {
+      "exchange": "GFEX",
+      "exchange_name": "广期所",
+      "title": "关于部分品种做市商增补名单的公告",
+      "notice_date": "2026-12-29",
+      "link": "http://www.gfex.com.cn/gfex/tzts/202612/37ee447eaa8b4db0a367898d731ad504.shtml"
+    },
+    {
+      "exchange": "GFEX",
+      "exchange_name": "广期所",
+      "title": "关于公布碳酸锂期货做市商名单的公告",
+      "notice_date": "2026-12-29",
+      "link": "http://www.gfex.com.cn/gfex/tzts/202612/078fb6b0aa344d3286fa8a97fc0d99f1.shtml"
+    },
+    {
+      "exchange": "DCE",
+      "exchange_name": "大商所",
+      "title": "关于减免交割手续费等相关费用的通知",
+      "notice_date": "2026-12-31",
+      "link": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625873.html"
+    },
+    {
+      "exchange": "DCE",
+      "exchange_name": "大商所",
+      "title": "关于设立棕榈油指定质检机构的公告",
+      "notice_date": "2026-12-31",
+      "link": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625836.html"
+    },
+    {
+      "exchange": "DCE",
+      "exchange_name": "大商所",
+      "title": "关于设立乙二醇指定交割仓库的公告",
+      "notice_date": "2026-12-31",
+      "link": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625832.html"
+    },
+    {
+      "exchange": "DCE",
+      "exchange_name": "大商所",
+      "title": "关于调整胶合板指定交割仓库及指定车板交割场所的公告",
+      "notice_date": "2026-12-31",
+      "link": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625828.html"
+    },
+    {
+      "exchange": "DCE",
+      "exchange_name": "大商所",
+      "title": "关于调整生猪指定交割仓库及指定车板交割场所的公告",
+      "notice_date": "2026-12-31",
+      "link": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625824.html"
+    },
+    {
+      "exchange": "DCE",
+      "exchange_name": "大商所",
+      "title": "关于调整鸡蛋指定交割仓库及指定车板交割场所的公告",
+      "notice_date": "2026-12-31",
+      "link": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625820.html"
+    },
+    {
+      "exchange": "DCE",
+      "exchange_name": "大商所",
+      "title": "关于厂库标准仓单担保品管理相关事项的通知",
+      "notice_date": "2026-12-31",
+      "link": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625816.html"
+    },
+    {
+      "exchange": "DCE",
+      "exchange_name": "大商所",
+      "title": "关于修改《大连商品交易所交易管理办法》《大连商品交易所期权交易管理办法》《大连商品交易所...",
+      "notice_date": "2026-12-30",
+      "link": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625659.html"
+    },
+    {
+      "exchange": "CFFEX",
+      "exchange_name": "中金所",
+      "title": "关于减半收取交割和行权（履约）手续费的通知",
+      "notice_date": "2026-12-31",
+      "link": "http://www.cffex.com.cn/cn/jystz/20261231/49030.html"
     },
     {
       "exchange": "CFFEX",
@@ -95,30 +200,142 @@
     {
       "exchange": "INE",
       "exchange_name": "上期能源",
-      "title": "关于就期货公司从事期货做市交易和衍生品对冲交易业务修订《上海国际能源交易中心交易细则》等相关业务规则的公告",
-      "notice_date": "2026-12-30",
-      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261230_834701.html"
+      "title": "关于做好市场风险控制工作的通知",
+      "notice_date": "2026-12-31",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261231_834792.html"
     },
     {
       "exchange": "INE",
       "exchange_name": "上期能源",
-      "title": "关于对部分客户采取限制开仓监管措施的公告",
-      "notice_date": "2026-12-29",
-      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261229_834688.html"
+      "title": "关于同意北方矿业有限责任公司“COMIKA”牌A级铜（湿法）注册的公告",
+      "notice_date": "2026-12-31",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261231_834789.html"
     },
     {
       "exchange": "INE",
       "exchange_name": "上期能源",
-      "title": "关于同意泰华树胶（大众）有限公司、广垦橡胶（泰东）有限公司、新同泰橡胶有限公司变更20号胶产品标识的公告",
-      "notice_date": "2026-12-29",
-      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261229_834680.html"
+      "title": "关于暂免收取商品注册费的通知",
+      "notice_date": "2026-12-31",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261231_834780.html"
     },
     {
       "exchange": "INE",
       "exchange_name": "上期能源",
-      "title": "关于2027年元旦期间有关工作安排的通知",
-      "notice_date": "2026-12-28",
-      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261228_834673.html"
+      "title": "关于暂免收取交割手续费等相关费用的通知",
+      "notice_date": "2026-12-31",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261231_834777.html"
+    },
+    {
+      "exchange": "INE",
+      "exchange_name": "上期能源",
+      "title": "关于套期保值交易手续费优惠的通知",
+      "notice_date": "2026-12-31",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261231_834768.html"
+    },
+    {
+      "exchange": "INE",
+      "exchange_name": "上期能源",
+      "title": "关于同意联润橡胶有限公司变更20号胶产品标识的公告",
+      "notice_date": "2026-12-31",
+      "link": "https://www.ine.cn/publicnotice/notice/202612/t20261231_834749.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "上海国际能源交易中心发布关于做好市场风险控制工作的通知",
+      "notice_date": "2026-12-31",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261231_834793.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于做好市场风险控制工作的通知",
+      "notice_date": "2026-12-31",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261231_834790.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于同意北方矿业有限责任公司“COMIKA”牌A级铜（湿法）注册的公告",
+      "notice_date": "2026-12-31",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261231_834788.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于暂免收取上期综合业务平台仓单交易手续费的通知",
+      "notice_date": "2026-12-31",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261231_834787.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "上海国际能源交易中心发布关于暂免收取商品注册费的通知",
+      "notice_date": "2026-12-31",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261231_834781.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "上海国际能源交易中心发布关于暂免收取交割手续费等相关费用的通知",
+      "notice_date": "2026-12-31",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261231_834778.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于暂免收取商品注册费的通知",
+      "notice_date": "2026-12-31",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261231_834785.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于暂免收取交割手续费等相关费用的通知",
+      "notice_date": "2026-12-31",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261231_834784.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "上海国际能源交易中心发布关于套期保值交易手续费优惠的通知",
+      "notice_date": "2026-12-31",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261231_834769.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于套期保值交易手续费优惠的通知",
+      "notice_date": "2026-12-31",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261231_834764.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于线材期货合约有关事项的通知",
+      "notice_date": "2026-12-31",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261231_834754.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "关于同意安徽通巨仓储物流有限公司成为铜期货交割仓库的公告",
+      "notice_date": "2026-12-31",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261231_834751.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "上海国际能源交易中心发布关于同意联润橡胶有限公司变更20号胶产品标识的公告",
+      "notice_date": "2026-12-31",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261231_834750.html"
+    },
+    {
+      "exchange": "SHFE",
+      "exchange_name": "上期所",
+      "title": "违规处理决定公告",
+      "notice_date": "2026-12-31",
+      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261231_834742.html"
     },
     {
       "exchange": "SHFE",
@@ -147,27 +364,6 @@
       "title": "上海国际能源交易中心发布关于同意泰华树胶（大众）有限公司、广垦橡胶（泰东）有限公司、新同泰橡胶有限公司变更20号胶产品标识的公告",
       "notice_date": "2026-12-29",
       "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261229_834681.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "关于2027年元旦期间有关工作安排的通知",
-      "notice_date": "2026-12-28",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261228_834672.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "违规处理决定公告",
-      "notice_date": "2026-12-28",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261228_834661.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "违规处理决定公告",
-      "notice_date": "2026-12-28",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261228_834660.html"
     }
   ]
 }
