@@ -1,11 +1,11 @@
 {
   "status": "success",
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "date_range": {
-    "start": "2026-12-29",
-    "end": "2027-01-01"
+    "start": "2026-12-30",
+    "end": "2027-01-02"
   },
-  "total": 51,
+  "total": 47,
   "failed_exchanges": [],
   "notices": [
     {
@@ -79,13 +79,6 @@
       "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/451acbd78e544dd7888d99daefe008f5.htm"
     },
     {
-      "exchange": "CZCE",
-      "exchange_name": "郑商所",
-      "title": "关于2027年元旦期间夜盘交易时间提示的通知",
-      "notice_date": "2026-12-29",
-      "link": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/965b4aad81c442a18596c2acd7c32de0.htm"
-    },
-    {
       "exchange": "GFEX",
       "exchange_name": "广期所",
       "title": "关于减免交割、期转现、仓单转让及套期保值手续费的通知",
@@ -105,20 +98,6 @@
       "title": "关于修改《广州期货交易所交易管理办法》等三项业务规则的通知",
       "notice_date": "2026-12-30",
       "link": "http://www.gfex.com.cn/gfex/tzts/202612/7c9e3ca85fb94b0f8774fc2d22964cec.shtml"
-    },
-    {
-      "exchange": "GFEX",
-      "exchange_name": "广期所",
-      "title": "关于部分品种做市商增补名单的公告",
-      "notice_date": "2026-12-29",
-      "link": "http://www.gfex.com.cn/gfex/tzts/202612/37ee447eaa8b4db0a367898d731ad504.shtml"
-    },
-    {
-      "exchange": "GFEX",
-      "exchange_name": "广期所",
-      "title": "关于公布碳酸锂期货做市商名单的公告",
-      "notice_date": "2026-12-29",
-      "link": "http://www.gfex.com.cn/gfex/tzts/202612/078fb6b0aa344d3286fa8a97fc0d99f1.shtml"
     },
     {
       "exchange": "DCE",
@@ -357,13 +336,6 @@
       "title": "上海国际能源交易中心发布关于就期货公司从事期货做市交易和衍生品对冲交易业务修订《上海国际能源交易中心交易细则》等相关业务规则的公告",
       "notice_date": "2026-12-30",
       "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261230_834702.html"
-    },
-    {
-      "exchange": "SHFE",
-      "exchange_name": "上期所",
-      "title": "上海国际能源交易中心发布关于同意泰华树胶（大众）有限公司、广垦橡胶（泰东）有限公司、新同泰橡胶有限公司变更20号胶产品标识的公告",
-      "notice_date": "2026-12-29",
-      "link": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261229_834681.html"
     }
   ]
 }
